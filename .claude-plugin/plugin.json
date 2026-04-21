@@ -1,0 +1,11 @@
+{
+    "name": "policyforge-skills",
+    "description": "A conversational skill pack for converting general agent policies into constrained harness permission drafts, with explicit downgrade handling and mandatory manual review.",
+    "version": "1.0.0",
+    "author": {
+      "name": "CYXCAT"
+    },
+    "license": "MIT",
+    "keywords": ["policyforge", "skills", "harness", "policy", "conversion"],
+    "skills": ["./skills/policyforge-skills"]
+  }

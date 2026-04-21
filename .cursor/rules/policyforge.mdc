@@ -1,0 +1,10 @@
+# PolicyForge Cursor Rule
+
+When the user asks to convert a policy file:
+
+- Read the provided JSON policy.
+- Map it into a Claude Code `permissions` draft.
+- Use only `allow`, `deny`, and `ask`.
+- Downgrade unclear or unrepresentable semantics to `ask`.
+- Explain mapping assumptions and fidelity risks.
+- End with a manual review warning.

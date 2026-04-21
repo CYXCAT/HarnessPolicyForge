@@ -1,0 +1,30 @@
+{
+    "name": "policyforge-skills",
+    "id": "policyforge-skills",
+    "owner": {
+      "name": "CYXCAT"
+    },
+    "metadata": {
+      "description": "A conversational skill pack for converting general agent policies into constrained harness permission drafts, with explicit downgrade handling and mandatory manual review.",
+      "version": "1.0.0"
+    },
+    "plugins": [
+      {
+        "name": "policyforge-skills",
+        "source": "./",
+        "description": "Convert general agent policies into constrained harness permission drafts with fidelity notes, safe downgrade behavior, and required human review.",
+        "version": "1.0.0",
+        "author": {
+          "name": "CYXCAT"
+        },
+        "keywords": [
+          "policyforge",
+          "skills",
+          "harness",
+          "policy",
+          "conversion"
+        ],
+        "category": "workflow"
+      }
+    ]
+  }
